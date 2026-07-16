@@ -1,0 +1,38 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.card{
+    width: 250px;
+    height: 375px;
+    border: 3px solid black;
+    border-radius: 3px;
+    padding: 10px 15px;
+}
+.card__span{
+    padding: 10px 15px;
+    background-color: green;
+    border-radius: 50px;
+    border: 2px solid green;
+}
+.card__img{
+    width: 200px;
+}
+.card__title{
+    text-transform: uppercase;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+.card__subtitle{
+    font-size: 14px;
+    font-family: fantasy;
+    margin-bottom: 25px;
+}
+.card__btn{
+    padding: 6px 35px;
+    border-radius: 50px;
+    background-color: rgb(202, 1, 233);
+    color: white;
+    border: none;
+}
